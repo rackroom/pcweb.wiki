@@ -1,7 +1,7 @@
 Welcome to the pcweb wiki!
 
-Welcome users! As you know we are working on creating a system to bolster backup automation for our business systems.
+Welcome users! This continues the work for creating a system to bolster backup automation for data integration.
 
-Some of the [pricecheckpro.com](http://pricecheckpro.com) team has contributed.
+Some of the design can be applicable to sites like [pricecheckpro.com](http://pricecheckpro.com).
 
 It would be good if you can update the documentation as the project is assembled!
